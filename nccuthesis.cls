@@ -11,12 +11,13 @@
 \ProvidesClass{nccuthesis}[2013/04/23 Thesis template for National Taiwan University]
 
 % Derived from book class
-\DeclareRobustCommand{\@typeen}{Master}
-\DeclareRobustCommand{\@typezh}{碩士學位}
+\DeclareRobustCommand{\@typeen}{Master's}
+\DeclareRobustCommand{\@typezh}{碩士}
 \DeclareRobustCommand{\@classen}{Thesis}
 \DeclareRobustCommand{\@classzh}{論文}
-\DeclareOption{phd}{\gdef\@typeen{Doctoral}\gdef\@typezh{博士}\gdef\@classen{Dissertation}}
-\DeclareOption{proposal}{\gdef\@typeen{Proposal for Doctoral}\gdef\@typezh{博士論文計畫提案書}\gdef\@classen{Dissertation}\gdef\@classzh{}}
+\DeclareOption{phd}{\gdef\@typeen{Doctoral}\gdef\@typezh{博士}\gdef\@classen{Dissertation}\gdef\@classzh{論文}}
+\DeclareOption{proposal}{\gdef\@typeen{Master's}\gdef\@typezh{碩士}\gdef\@classen{Thesis Proposal}\gdef\@classzh{論文計畫書}}
+\DeclareOption{progress}{\gdef\@typeen{Master's}\gdef\@typezh{碩士}\gdef\@classen{Thesis Progress Report}\gdef\@classzh{論文進度報告}}
 
 \def\@doubleline{1.9}
 \def\@onehalfline{1.62}
@@ -66,23 +67,23 @@
     \vspace{1cm}
     \begin{singlespace}
     \begin{center}
-      \fontsize{18}{27}\selectfont
+      \fontsize{18}{30}\selectfont
       \@universityzh\@collegezh\@institutezh\par
-        \@typezh{}\@classzh\par
-      {\fontsize{14}{21}\selectfont
-        \@instituteen\par
-        \@collegeen\par}
-      {\fontsize{16}{24}\selectfont
-        \@universityen\par
-        \@typeen{} \@classen\par}
+      \@instituteen\par
+      \@collegeen\par
+      \@universityen\par
+      \@typezh\@classzh\par
+      \@typeen\ \@classen\par
       \vspace{\fill}
-      \@titlezh\par
-      \@titleen\par
+      {\fontsize{20}{30}\selectfont
+        \@titlezh\par}
+      {\fontsize{16}{30}\selectfont
+        \@titleen\par}
       \vspace{\fill}
       指導教授：\@advisorzh\\
       Advisor: \@advisoren\par
-       研究生:\@authorzh\\
-       \@authoren\par
+      研究生：\@authorzh\\
+      Student: \@authoren\par
       \vspace{1.5cm} 
       中華民國 \@yearzh 年 \@monthzh 月\\
       \@monthen, \@yearen

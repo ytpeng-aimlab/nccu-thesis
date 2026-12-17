@@ -16,7 +16,7 @@
 \usepackage{adjustbox}
 
 % Format the refs
-\usepackage[sort,comma]{natbib}
+\usepackage[numbers,comma,square,sort]{natbib}
 \usepackage[hidelinks]{hyperref}
 
 % For the tree
@@ -38,8 +38,8 @@
 \pgfplotsset{compat=1.14}
 \begin{document}
 
-% 政大論文浮水印
-\input{src/with-watermark.tex}
+% Disable watermark by default
+\input{src/without-watermark.tex}
 
 \hypersetup{pageanchor=false}
 
@@ -52,12 +52,6 @@
 \hypersetup{pageanchor=true}
 \pagenumbering{roman}
 \phantomsection
-
-% generate certification
-% \makecertification
-% or include scanned pdf
-\addcontentsline{toc}{chapter}{口試委員會審定書}
-\includepdf[pages={1}]{pdfs/cert.pdf}
 
 \input{acknowledgements}
 \input{abstract}
@@ -76,12 +70,9 @@
 
 % Your thesis goes here
 \input{chapters/introduction}
-\input{chapters/systemmodel}
-\input{chapters/algorithms}
-\input{chapters/analysis}
-\input{chapters/implementation}
-\input{chapters/experiment}
-\input{chapters/related}
+\input{chapters/related_work}
+\input{chapters/approach}
+\input{chapters/experiments}
 \input{chapters/conclusion}
 
 \@startappendix
@@ -93,7 +84,7 @@
 \clearpages
 \phantomsection
 \addcontentsline{toc}{chapter}{\bibname}
-\bibliographystyle{apa}
+\bibliographystyle{plain}
 
 % Your bibliography goes here
 \bibliography{thesis}
