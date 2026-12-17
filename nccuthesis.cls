@@ -16,7 +16,8 @@
 \DeclareRobustCommand{\@classen}{Thesis}
 \DeclareRobustCommand{\@classzh}{論文}
 \DeclareOption{phd}{\gdef\@typeen{Doctoral}\gdef\@typezh{博士}\gdef\@classen{Dissertation}\gdef\@classzh{論文}}
-\DeclareOption{proposal}{\gdef\@typeen{Proposal for Doctoral}\gdef\@typezh{博士論文計畫提案書}\gdef\@classen{Dissertation}\gdef\@classzh{}}
+\DeclareOption{proposal}{\gdef\@typeen{Master's}\gdef\@typezh{碩士}\gdef\@classen{Thesis Proposal}\gdef\@classzh{論文計畫書}}
+\DeclareOption{progress}{\gdef\@typeen{Master's}\gdef\@typezh{碩士}\gdef\@classen{Thesis Progress Report}\gdef\@classzh{論文進度報告}}
 
 \def\@doubleline{1.9}
 \def\@onehalfline{1.62}
